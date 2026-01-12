@@ -16,13 +16,13 @@ function Education() {
 				/>
 				<div className="schoolName">
 					<p>
-						Shri Vridheshwar High School,
-						<br /> Tisgaon
+						Shri Jain Vidyalaya ,
+						<br /> Jalna
 					</p>
 					<p>2019</p>
 				</div>
 				<p>X</p>
-				<p>83.40%</p>
+				<p>61.00%</p>
 			</div>
 			<div className="schoolCard">
 				<img
@@ -32,29 +32,29 @@ function Education() {
 				/>
 				<div className="schoolName">
 					<p>
-						Shri Vridheshwar Junior College,
-						<br /> Tisgaon
+						Adarsh Junior College,
+						<br /> Jalna
 					</p>
 					<p>2021</p>
 				</div>
 				<p>XII</p>
-				<p>83.67%</p>
+				<p>86.00%</p>
 			</div>
 			<div className="schoolCard">
 				<img
 					className="schoolImage"
 					src={BCS}
-					alt="Dr. D. Y. Patil Arts, Commerce and Science college, pimpri"
+					alt="Pratibha College, Commerce and Science college, Chinchwad"
 				/>
 				<div className="schoolName">
 					<p>
-						Dr. D. Y. Patil ACS College, <br />
-						pimpri
+						Pratibha College, <br />
+						Chinchwad
 					</p>
 					<p>2024</p>
 				</div>
 				<p>BSc(Computer Science)</p>
-				<p>8.55 CGPA</p>
+				<p>7.85 CGPA</p>
 			</div>
 			<div className="schoolCard">
 				<img

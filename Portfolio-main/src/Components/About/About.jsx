@@ -39,9 +39,9 @@ const About = ({ innerRef }) => {
 					</div>
 
 					<p className="intro">
-						My Name is Akshay Pise. I just completed Bsc(Computer Science) in
-						Dr. D. Y. Patil Arts, Commerce and Science College, Pimpri. <br />I
-						am Software Developer. I Like to Learn by Trial and Error Method by
+						My Name is Yash Amte. I just completed Bsc(Computer Science) in
+						Pratibha College of Commerce and Science College, chinchwad. <br />I
+						am Software Engineer. I Like to Learn by Trial and Error Method by
 						Myself. <br />I am Quick Learner and Love to Learn new Thing and
 						Technologies, also I Love to Code.
 					</p>

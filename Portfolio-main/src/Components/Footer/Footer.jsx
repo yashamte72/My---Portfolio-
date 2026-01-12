@@ -10,7 +10,7 @@ const Footer = () => {
 		<section id="Footer">
 			<div className="footer_container">
 				<h3>
-					<span>Akshay Pise</span> Portfolio
+					<span>Yash Amte</span> Portfolio
 				</h3>
 				<p>
 					This Website Created With Technologies Like React, E-mailJS api, CSS,

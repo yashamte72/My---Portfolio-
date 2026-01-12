@@ -10,7 +10,7 @@ const Frontend = () => {
 					<div className="experience_details2">
 						<TbDiscountCheckFilled className="experience_details-icon" />
 						<div>
-							<h4>C / C++</h4>
+							<h4>Python / java / c</h4>
 							<small className="text-light">Experienced</small>
 						</div>
 					</div>
@@ -35,7 +35,7 @@ const Frontend = () => {
 						<TbDiscountCheckFilled className="experience_details-icon" />
 						<div>
 							<h4>JavaScript</h4>
-							<small className="text-light">Experienced</small>
+							<small className="text-light">Intermediate</small>
 						</div>
 					</div>
 					<div className="progressbar">
@@ -70,7 +70,7 @@ const Frontend = () => {
 					<div className="experience_details2">
 						<TbDiscountCheckFilled className="experience_details-icon" />
 						<div>
-							<h4>Node.js</h4>
+							<h4>SQL</h4>
 							<small className="text-light">Intermediate</small>
 						</div>
 					</div>
@@ -82,7 +82,7 @@ const Frontend = () => {
 					<div className="experience_details2">
 						<TbDiscountCheckFilled className="experience_details-icon" />
 						<div>
-							<h4>Kotlin</h4>
+							<h4>Excel</h4>
 							<small className="text-light">Intermediate</small>
 						</div>
 					</div>
@@ -90,30 +90,7 @@ const Frontend = () => {
 						<div className="bar_KT"></div>
 					</div>
 				</article>
-				<article className="experience_details">
-					<div className="experience_details2">
-						<TbDiscountCheckFilled className="experience_details-icon" />
-						<div>
-							<h4>Java</h4>
-							<small className="text-light">Intermediate</small>
-						</div>
-					</div>
-					<div className="progressbar">
-						<div className="bar_JAVA"></div>
-					</div>
-				</article>
-				<article className="experience_details">
-					<div className="experience_details2">
-						<TbDiscountCheckFilled className="experience_details-icon" />
-						<div>
-							<h4>Python</h4>
-							<small className="text-light">Intermediate</small>
-						</div>
-					</div>
-					<div className="progressbar">
-						<div className="bar_PY"></div>
-					</div>
-				</article>
+				
 			</div>
 		</div>
 	);

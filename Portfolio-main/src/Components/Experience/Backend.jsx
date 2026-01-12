@@ -47,7 +47,7 @@ const Backend = () => {
 						<TbDiscountCheckFilled className="experience_details-icon" />
 						<div>
 							<h4>Git</h4>
-							<small className="text-light">Intermediate</small>
+							<small className="text-light">Experienced</small>
 						</div>
 					</div>
 					<div className="progressbar">

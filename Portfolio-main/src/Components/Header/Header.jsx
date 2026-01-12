@@ -18,7 +18,7 @@ const Header = ({ innerRef }) => {
 				<div className="headerMain">
 					<div className="header_text">
 						<h5>Hello I'm</h5>
-						<h1>Akshay Pise</h1>
+						<h1>Yash Amte</h1>
 						<div className="text-light">
 							<h4>
 								<span>{TextWords}</span>
