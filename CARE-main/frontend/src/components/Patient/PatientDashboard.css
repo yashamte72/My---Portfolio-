@@ -1,0 +1,158 @@
+.patient-dashboard {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+.dashboard-header {
+  background: white;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logout-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.dashboard-content {
+  padding: 2rem;
+}
+
+.google-fit-warning {
+  background: #fff3cd;
+  border: 1px solid #ffeaa7;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.connect-btn {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.current-hr-card,
+.chart-card,
+.warnings-card {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.hr-display {
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.hr-value {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #007bff;
+}
+
+.hr-unit {
+  font-size: 1.2rem;
+  color: #666;
+  margin-left: 0.5rem;
+}
+
+.hr-status {
+  font-size: 1.1rem;
+  margin-top: 0.5rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  display: inline-block;
+}
+
+.last-updated {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 1rem;
+}
+
+.no-data,
+.no-warnings {
+  text-align: center;
+  color: #666;
+  font-style: italic;
+  padding: 2rem;
+}
+
+.warnings-list {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.warning-item {
+  border-left: 4px solid;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background: #f8f9fa;
+  border-radius: 0 4px 4px 0;
+}
+
+.warning-item.warning {
+  border-left-color: #ffc107;
+}
+
+.warning-item.critical {
+  border-left-color: #dc3545;
+}
+
+.warning-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.warning-type {
+  font-weight: bold;
+}
+
+.warning-time {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.warning-message {
+  margin-bottom: 0.5rem;
+}
+
+.warning-hr {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 1.2rem;
+}
